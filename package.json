@@ -59,7 +59,7 @@
     "jsdom": "^31.3.0",
     "playwright": "^1.59.1",
     "prettier": "^3.10.3",
-    "prisma": "^7.10.1",
+    "prisma": "^8.0.1",
     "tailwindcss": "^4",
     "typescript": "^7",
     "vitest": "^5.1.2"
